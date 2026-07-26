@@ -57,3 +57,23 @@ dialog::backdrop{background:rgba(20,12,8,.68);backdrop-filter:blur(4px)}
 @media(max-width:700px){
   .topbar{height:64px;padding:0 14px}main{padding:16px 12px 90px}.hero{padding:26px 20px;border-radius:22px}.heroStats{grid-template-columns:repeat(3,1fr)}.heroStats div{padding:12px}.heroStats strong{font-size:21px}.searchPanel{margin-top:12px}.filters{grid-template-columns:1fr 1fr}.grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.cardBody{padding:12px}.card h3{font-size:15px}.coverFallback{font-size:22px}.sectionHead h2{font-size:23px}.mobileNav{position:fixed;bottom:0;left:0;right:0;height:68px;background:var(--surface);border-top:1px solid var(--line);display:grid;grid-template-columns:repeat(3,1fr);z-index:30;padding-bottom:env(safe-area-inset-bottom)}.mobileNav button{border:0;background:transparent;color:var(--muted);display:grid;place-items:center;font-size:11px}.mobileNav button span{font-size:20px}.mobileNav button.active{color:var(--accent);font-weight:800}}
 @media(max-width:430px){.filters{grid-template-columns:1fr}.heroStats{gap:6px}.heroStats span{font-size:10px}.grid{grid-template-columns:1fr 1fr}.sub{display:block}.sub span{display:block;margin-top:2px}}
+
+
+/* Organização por sub-nicho */
+#grid.grid{display:block}
+.subnicheSection{margin:0 0 34px}
+.subnicheHead{display:flex;align-items:center;gap:18px;margin-bottom:16px;padding:14px;border:1px solid var(--line);border-radius:22px;background:var(--card)}
+.subnicheHead h3{margin:2px 0 3px;font-size:1.55rem}
+.subnicheHead p,.subnicheHead span{margin:0;color:var(--muted)}
+.subnicheImage{width:112px;height:82px;border-radius:16px;background-size:cover;background-position:center;flex:none}
+.subgrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.showSub{margin:14px auto 0;display:block;border:1px solid var(--line);background:var(--card);color:var(--text);padding:11px 18px;border-radius:999px;font-weight:700;cursor:pointer}
+.linkPending{display:inline-flex;align-items:center;padding:8px 10px;border-radius:10px;background:var(--soft);color:var(--muted);font-size:.78rem;font-weight:700}
+@media(max-width:1000px){.subgrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:760px){
+  .subgrid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .subnicheHead{gap:12px;padding:10px}
+  .subnicheImage{width:88px;height:68px}
+  .subnicheHead h3{font-size:1.15rem}
+}
+@media(max-width:430px){.subgrid{grid-template-columns:1fr}}

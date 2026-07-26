@@ -1,28 +1,35 @@
-# Moldes Pro 2.0 — Fase 1
+# Moldes Pro 2.0 — versão organizada por sub-nicho
 
-Esta versão consolida o inventário dos oito pacotes enviados numa biblioteca única.
+## Alterações feitas
 
-## Já funciona
+- Coleções repetidas foram fundidas quando tinham o mesmo público, tipo de peça e nome normalizado.
+- A biblioteca agora é dividida por sub-nicho: Vestidos, Blusas e tops, Pijamas, Fitness, Pets, etc.
+- Cada módulo recebeu uma imagem própria relacionada com o conteúdo.
+- Itens sem fotografia usam automaticamente a imagem do módulo.
+- O texto “Aguardando link” foi substituído por “Link por associar”.
+- Foi adicionado um filtro específico por tipo de peça.
 
-- 2.036 coleções catalogadas
-- 3.137 ficheiros inventariados
-- pesquisa instantânea
-- filtros por público, categoria e tamanho
-- favoritos
-- histórico de moldes recentes
-- área de videoaulas
-- modo escuro
-- instalação como PWA
-- layout para telemóvel e computador
+## Estado dos ficheiros
+
+As imagens funcionam no app porque estão incluídas no projeto.
+
+Os PDFs, vídeos e CDRs continuam sem abrir porque os ficheiros grandes não estão alojados dentro do app e o inventário ainda não contém URLs públicas. Para ativar os botões, associe os links do Drive no campo `url` de cada ficheiro no `catalog.json`, ou use o `links-template.csv`.
+
+## Números desta versão
+
+- Coleções antes: 2036
+- Coleções depois de agrupar duplicados: 1165
+- Sub-nichos: 19
+- Ficheiros inventariados: 4132
 
 ## Publicação
 
-Envie todos os ficheiros desta pasta para a raiz de um novo repositório GitHub e ligue-o à Vercel.
+Substitua no repositório:
 
-## Etapa ainda necessária
+- `index.html`
+- `app.js`
+- `styles.css`
+- `catalog.json`
+- pasta `assets/`
 
-Os PDFs, vídeos e ficheiros CDR continuam nos pacotes originais. O catálogo guarda o nome e o caminho de cada ficheiro, mas os botões só podem abrir o conteúdo depois de receberem URLs públicas ou assinadas.
-
-Preencha o campo `url` de cada ficheiro no `catalog.json`, ou use o modelo `links-template.csv` para associar os links do Drive.
-
-Não coloque os arquivos de centenas de MB diretamente na Vercel. Use Google Drive, Cloudflare R2, Supabase Storage ou outro armazenamento de ficheiros.
+Depois aguarde o novo deploy da Vercel.
