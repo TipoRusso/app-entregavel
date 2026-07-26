@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="pt-PT">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="theme-color" content="#241810">
+  <title>Moldes Pro 2.0</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brandmark">MP</div>
+      <div><strong>Moldes Pro</strong><span>Biblioteca de moldes</span></div>
+    </div>
+    <button id="themeBtn" class="iconbtn" aria-label="Alternar tema">◐</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <span class="pill">Moldes organizados num só lugar</span>
+        <h1>Encontre o molde certo em segundos.</h1>
+        <p>Pesquise por peça, público, categoria ou tamanho. Guarde favoritos e volte aos últimos moldes que consultou.</p>
+      </div>
+      <div class="heroStats">
+        <div><strong id="statItems">0</strong><span>coleções</span></div>
+        <div><strong id="statFiles">0</strong><span>ficheiros</span></div>
+        <div><strong id="statCats">0</strong><span>categorias</span></div>
+      </div>
+    </section>
+
+    <section class="searchPanel">
+      <label class="search">
+        <span>⌕</span>
+        <input id="searchInput" type="search" placeholder="Pesquisar vestido, pijama, pet, tamanho...">
+      </label>
+      <div class="filters">
+        <select id="audienceFilter"><option value="">Todos os públicos</option></select>
+        <select id="categoryFilter"><option value="">Todas as categorias</option></select>
+        <select id="sizeFilter"><option value="">Todos os tamanhos</option></select>
+        <select id="sortFilter">
+          <option value="title">Nome A–Z</option>
+          <option value="files">Mais ficheiros</option>
+          <option value="recent">Consultados recentemente</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="quick">
+      <button data-view="all" class="active">Todos</button>
+      <button data-view="favorites">Favoritos <span id="favCount">0</span></button>
+      <button data-view="recent">Recentes</button>
+      <button data-view="video">Videoaulas</button>
+    </section>
+
+    <section class="sectionHead">
+      <div><h2 id="resultTitle">Biblioteca completa</h2><p id="resultCount">A carregar...</p></div>
+      <button id="clearBtn" class="linkbtn">Limpar filtros</button>
+    </section>
+
+    <section id="grid" class="grid" aria-live="polite"></section>
+    <div id="empty" class="empty" hidden>
+      <h3>Nenhum resultado</h3>
+      <p>Tente outro termo ou limpe os filtros.</p>
+    </div>
+    <button id="loadMore" class="loadMore" hidden>Mostrar mais</button>
+  </main>
+
+  <dialog id="detailDialog">
+    <button class="close" id="closeDialog" aria-label="Fechar">×</button>
+    <div id="detailContent"></div>
+  </dialog>
+
+  <nav class="mobileNav">
+    <button data-mobile-view="all" class="active"><span>⌂</span>Início</button>
+    <button data-mobile-view="favorites"><span>♡</span>Favoritos</button>
+    <button data-mobile-view="recent"><span>↺</span>Recentes</button>
+  </nav>
+
+  <script src="app.js"></script>
+</body>
+</html>

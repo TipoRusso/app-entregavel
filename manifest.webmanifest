@@ -1,0 +1,9 @@
+{
+  "name": "Moldes Pro 2.0",
+  "short_name": "Moldes Pro",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f6f1eb",
+  "theme_color": "#241810",
+  "icons": []
+}
